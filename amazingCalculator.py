@@ -16,3 +16,5 @@ class Calculator:
         if self.history:
             return self.history[-1]
         return None
+    def divide(self, a, b):
+        return a / b
