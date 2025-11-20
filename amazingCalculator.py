@@ -18,5 +18,6 @@ class Calculator:
             return self.history[-1]
         return None
     def divide(self, a, b):
+        if b == 0:
+            raise ValueError("Cannot divide by zero.")
         return a / b
-
