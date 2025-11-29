@@ -8,6 +8,7 @@ class Calculator:
         return result
 
     def subtract(self, a, b):
+
         result = a - b
         self.history.append(result)
         return result
@@ -16,3 +17,18 @@ class Calculator:
         if self.history:
             return self.history[-1]
         return None
+
+    def divide(self, a, b):
+        if b == 0:
+            raise ValueError("Cannot divide by zero.")
+        return a / b
+
+    def multiply(self, a, b):
+        result = a * b
+        self.history.append(result)
+        return result
+    
+    def pow(self, a, b):
+        result = a ** b
+        self.history.append(result)
+        return result
