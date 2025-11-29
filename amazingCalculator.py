@@ -17,7 +17,15 @@ class Calculator:
         if self.history:
             return self.history[-1]
         return None
+<<<<<<< HEAD
     def divide(self, a, b):
         if b == 0:
             raise ValueError("Cannot divide by zero.")
         return a / b
+=======
+
+    def multiply(self, a, b):
+        result = a * b
+        self.history.append(result)
+        return result
+>>>>>>> feature/multiply
