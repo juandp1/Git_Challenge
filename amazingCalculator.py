@@ -8,6 +8,7 @@ class Calculator:
         return result
 
     def subtract(self, a, b):
+
         result = a - b
         self.history.append(result)
         return result
@@ -18,3 +19,4 @@ class Calculator:
         return None
     def divide(self, a, b):
         return a / b
+
